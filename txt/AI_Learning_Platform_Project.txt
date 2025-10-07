@@ -1,0 +1,9 @@
+HTML LINK: file:///C:/Users/thoma/OneDrive/Desktop/DT/prototype/dashboard.html
+
+AI Learning Platform Project
+
+An adaptive education platform that embeds AI-driven support directly into classroom tools to personalize learning, close skill gaps, and ease teacher workloads. The platform integrates with major LMS systems (Canvas, Google Classroom, Schoology) and uses real-time analytics to guide both students and educators.
+
+Key goals include improving test scores by 15%, reducing teacher prep time by 20%, and maintaining 70% weekly student engagement. The platform provides personalized hints, examples, and assignments aligned with curriculum standards while ensuring data privacy through FERPA, COPPA, and GDPR compliance.
+
+Designed as a teacher’s co-pilot—not a replacement—it enhances accessibility, supports multilingual learning, and scales responsibly with AI governance. Positioned within a growing $30B AI-in-education market, the AI Learning Platform delivers measurable outcomes and drives the next generation of digital learning experiences.

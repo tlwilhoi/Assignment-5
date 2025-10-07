@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Thomas Wilhoite</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header role="banner">
+        <nav role="navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main id="main-content" role="main">
+        <h1>Technology & Research Portfolio</h1>
+        <p class="projects-intro">I combine technology and behavioral research—building AI systems that personalize learning while exploring how people make decisions. My goal is to use data and design to drive understanding and positive change.</p>
+        
+        <div class="projects-grid">
+            <!-- Project 1: AI Learning Platform -->
+            <div class="project-card" role="article" aria-labelledby="ai-platform-title">
+                <div class="project-image">
+                    <img src="images/AI Tutor Dashboard.png" alt="Screenshot of AI Learning Platform dashboard displaying student performance analytics, personalized learning recommendations, and real-time engagement metrics in a modern web interface" class="project-screenshot" data-fullsize="images/AI Tutor Dashboard.png">
+                    <img src="images/AI Tutor Pic 2.png" alt="Additional view of AI Learning Platform interface showing personalized learning features and student interaction components" class="project-screenshot" data-fullsize="images/AI Tutor Pic 2.png">
+                </div>
+                <div class="project-content">
+                    <h2 id="ai-platform-title">AI Learning Platform</h2>
+                    <p class="project-description">An adaptive education platform that embeds AI-driven support directly into classroom tools to personalize learning, close skill gaps, and ease teacher workloads. The platform integrates with major LMS systems (Canvas, Google Classroom, Schoology) and uses real-time analytics to guide both students and educators.</p>
+                    <p class="project-description">Key goals include improving test scores by 15%, reducing teacher prep time by 20%, and maintaining 70% weekly student engagement. The platform provides personalized hints, examples, and assignments aligned with curriculum standards while ensuring data privacy through FERPA, COPPA, and GDPR compliance.</p>
+                    <div class="project-buttons">
+                        <a href="#" class="btn btn-primary" aria-disabled="true">Live Demo</a>
+                        <a href="#" class="btn btn-secondary" aria-disabled="true">Repository</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: Research Study -->
+            <div class="project-card" role="article" aria-labelledby="research-project-title">
+                <div class="project-gallery">
+                    <div class="gallery-container">
+                        <img src="images/.5 research.png" alt="Research study visualization showing statistical analysis results, participant demographics, and research methodology for sex differences in drinking context concerns study" class="gallery-image active" data-index="0" data-fullsize="images/.5 research.png">
+                        <img src="images/1research.png" alt="Additional research findings showing bar charts and statistical results for CAUSA (concerns about unwanted sexual advances) across different drinking contexts" class="gallery-image" data-index="1" data-fullsize="images/1research.png">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" aria-label="Previous image">‹</button>
+                        <div class="gallery-indicators">
+                            <button class="indicator active" data-index="0" aria-label="Go to image 1"></button>
+                            <button class="indicator" data-index="1" aria-label="Go to image 2"></button>
+                        </div>
+                        <button class="gallery-btn next-btn" aria-label="Next image">›</button>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h2 id="research-project-title">Sex Differences in Drinking Context Research</h2>
+                    <p class="project-description">A comprehensive research study investigating sex differences in concerns about unwanted sexual advances (CAUSA) in drinking contexts. The study examined how familiarity of people and location, and party size influence drinking decisions among undergraduate students.</p>
+                    <p class="project-description">The research involved 569 participants (120 men, 449 women) across 8 hypothetical scenarios varying in closeness with friends, location familiarity, and event size. Results revealed significant sex differences in CAUSA, with women showing higher concerns in unfamiliar large party settings compared to familiar small gatherings, and CAUSA being a stronger predictor of drinking decisions in unfamiliar contexts.</p>
+                    <div class="project-buttons">
+                        <a href="https://doi.org/10.1080/10826084.2025.2548305" class="btn btn-primary" target="_blank" rel="noopener noreferrer">View Publication</a>
+                        <a href="#" class="btn btn-secondary" aria-disabled="true">Repository</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- AI Platform Lightbox Modal -->
+        <div id="ai-lightbox-modal" class="lightbox-modal" role="dialog" aria-labelledby="ai-lightbox-title" aria-hidden="true">
+            <div class="lightbox-content">
+                <div class="lightbox-header">
+                    <h3 id="ai-lightbox-title">AI Learning Platform</h3>
+                    <button class="lightbox-close ai-lightbox-close" aria-label="Close lightbox">&times;</button>
+                </div>
+                <div class="lightbox-body">
+                    <img id="ai-lightbox-image" src="" alt="" class="lightbox-img">
+                </div>
+                <div class="lightbox-footer">
+                    <button class="lightbox-nav prev-lightbox ai-prev-lightbox" aria-label="Previous image">‹</button>
+                    <span class="lightbox-counter">
+                        <span id="ai-current-image">1</span> / <span id="ai-total-images">2</span>
+                    </span>
+                    <button class="lightbox-nav next-lightbox ai-next-lightbox" aria-label="Next image">›</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Research Project Lightbox Modal -->
+        <div id="research-lightbox-modal" class="lightbox-modal" role="dialog" aria-labelledby="research-lightbox-title" aria-hidden="true">
+            <div class="lightbox-content">
+                <div class="lightbox-header">
+                    <h3 id="research-lightbox-title">Research Study</h3>
+                    <button class="lightbox-close research-lightbox-close" aria-label="Close lightbox">&times;</button>
+                </div>
+                <div class="lightbox-body">
+                    <img id="research-lightbox-image" src="" alt="" class="lightbox-img">
+                </div>
+                <div class="lightbox-footer">
+                    <button class="lightbox-nav prev-lightbox research-prev-lightbox" aria-label="Previous image">‹</button>
+                    <span class="lightbox-counter">
+                        <span id="research-current-image">1</span> / <span id="research-total-images">2</span>
+                    </span>
+                    <button class="lightbox-nav next-lightbox research-next-lightbox" aria-label="Next image">›</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer role="contentinfo">
+        <p>&copy; <span id="copyright-year"></span> Thomas Wilhoite | 
+        <a href="https://github.com/tlwilhoi" target="_blank" rel="noopener noreferrer">View Source Code</a></p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

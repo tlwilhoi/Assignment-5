@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Thomas Wilhoite</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Subtle Floating Elements -->
+    <div class="floating-elements">
+        <div class="floating-circle"></div>
+        <div class="floating-circle"></div>
+        <div class="floating-circle"></div>
+        <div class="floating-circle"></div>
+    </div>
+    
+    <!-- Welcome Splash Screen -->
+    <div id="welcome-splash" class="welcome-splash">
+        <div class="welcome-content">
+            <h1 class="welcome-message">I'm happy you're here!</h1>
+        </div>
+    </div>
+    
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header role="banner">
+        <nav role="navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main id="main-content" role="main">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Hello, I'm Thomas Wilhoite</h1>
+                    <p class="hero-intro">I'm a Master of Science in Information Systems (MSIS) student at the Kelley School of Business, where I blend research, analytics, and systems thinking to solve complex problems and create meaningful connections.</p>
+                    <div class="hero-buttons">
+                        <a href="projects.html" class="btn btn-primary">View Projects</a>
+                        <a href="resume.html" class="btn btn-secondary">See Resume</a>
+                    </div>
+                </div>
+                    <div class="hero-image">
+                        <div class="image-carousel">
+                            <img src="images/Headshot.jpeg" alt="Professional headshot of Thomas Wilhoite, a graduate student in Information Systems, wearing business attire" class="profile-image active" data-index="0">
+                            <img src="images/IMG_5533.jpeg" alt="Thomas Wilhoite in a casual setting, showing personality and approachability" class="profile-image" data-index="1">
+                            <img src="images/IMG_6441.jpeg" alt="Thomas Wilhoite in another personal moment, demonstrating authenticity and character" class="profile-image" data-index="2">
+                        </div>
+                        <div class="carousel-indicators">
+                            <button class="carousel-dot active" data-index="0" aria-label="Show professional headshot"></button>
+                            <button class="carousel-dot" data-index="1" aria-label="Show casual photo 1"></button>
+                            <button class="carousel-dot" data-index="2" aria-label="Show casual photo 2"></button>
+                        </div>
+                    </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer role="contentinfo">
+        <p>&copy; <span id="copyright-year"></span> Thomas Wilhoite | 
+        <a href="https://github.com/tlwilhoi" target="_blank" rel="noopener noreferrer">View Source Code</a></p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
